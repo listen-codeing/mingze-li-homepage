@@ -1,5 +1,6 @@
 (function () {
   const englishPublications = [
+    "Mingze Li, Yuanjun Feng*, Qingcheng Zeng*, Dongping Song. Network-Based Formulation and Logic-Based Benders Decomposition for the Integrated Scheduling of Quay Cranes and AGVs in Automated Container Terminals. Transportation Research Part E: Logistics and Transportation Review, 2026 (accepted).",
     "Mingze Li, Chenrui Qu*, Kailing Li*, Qingcheng Zeng. Predict-then-optimize for automated guided vehicle opportunity recharging scheduling considering nonlinear charging time. Engineering Applications of Artificial Intelligence, 2026, 185: 116510. https://doi.org/10.1016/j.engappai.2026.116510.",
     "Mingze Li, Bo Ren*, Huan Zhang, Ping He. A Data-Driven Scheduling Framework for Autonomous Mobile Robots with Flexible Charging in Uncertain Hospitals. Computers & Industrial Engineering, 2026, 222: 112395. https://doi.org/10.1016/j.cie.2026.112395.",
     "Mingze Li, Huan Zhang*, Weiyou Guo, Kailing Li. Distributionally Robust Energy Replenishment Scheduling for Line-Haul Electric Heavy-Duty Trucks under the Battery Leasing-Swapping Mode. Computers & Industrial Engineering, 2026, 220: 112215. https://doi.org/10.1016/j.cie.2026.112215.",
@@ -17,6 +18,7 @@
   ];
 
   const chinesePublications = [
+    "Mingze Li, Yuanjun Feng*, Qingcheng Zeng*, Dongping Song. Network-Based Formulation and Logic-Based Benders Decomposition for the Integrated Scheduling of Quay Cranes and AGVs in Automated Container Terminals. Transportation Research Part E: Logistics and Transportation Review, 2026（录用）.",
     "Mingze Li, Chenrui Qu*, Kailing Li*, Qingcheng Zeng. Predict-then-optimize for automated guided vehicle opportunity recharging scheduling considering nonlinear charging time. Engineering Applications of Artificial Intelligence, 2026, 185: 116510. https://doi.org/10.1016/j.engappai.2026.116510.",
     "Mingze Li, Bo Ren*, Huan Zhang, Ping He. A Data-Driven Scheduling Framework for Autonomous Mobile Robots with Flexible Charging in Uncertain Hospitals. Computers & Industrial Engineering, 2026, 222: 112395. https://doi.org/10.1016/j.cie.2026.112395.",
     "Mingze Li, Huan Zhang*, Weiyou Guo, Kailing Li. Distributionally Robust Energy Replenishment Scheduling for Line-Haul Electric Heavy-Duty Trucks under the Battery Leasing-Swapping Mode. Computers & Industrial Engineering, 2026, 220: 112215. https://doi.org/10.1016/j.cie.2026.112215.",
@@ -38,6 +40,7 @@
     "Statistics & Decision",
     "Computers & Industrial Engineering",
     "Engineering Applications of Artificial Intelligence",
+    "Transportation Research Part E: Logistics and Transportation Review",
     "Journal of Library and Information Science",
     "Frontiers in Marine Science",
     "IEEE Transactions on Intelligent Transportation Systems",
@@ -55,6 +58,7 @@
     "统计与决策",
     "Computers & Industrial Engineering",
     "Engineering Applications of Artificial Intelligence",
+    "Transportation Research Part E: Logistics and Transportation Review",
     "Journal of Library and Information Science",
     "Frontiers in Marine Science",
     "IEEE Transactions on Intelligent Transportation Systems",
